@@ -1,0 +1,187 @@
+.doc-toolbar,
+.doc-tabs,
+.doc-controls,
+.doc-heading,
+.doc-record {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.doc-toolbar,
+.doc-heading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.doc-tabs {
+  gap: 3px;
+  padding: 4px;
+  background: #e7ebf4;
+  border-radius: 9px;
+}
+.doc-tabs a,
+.doc-action,
+.doc-secondary,
+.doc-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 550;
+}
+.doc-tabs .active {
+  background: #fff;
+  color: #373b9e;
+}
+.doc-action {
+  background: #434ac4;
+  color: white;
+}
+.doc-secondary {
+  background: #edf0fc;
+  color: #373b9e;
+}
+.doc-back {
+  padding-left: 0;
+  color: #4248aa;
+}
+.doc-record,
+.doc-event {
+  padding: 16px 0;
+  border-bottom: 1px solid #e3e8f1;
+}
+.doc-record:last-child,
+.doc-event:last-child {
+  border: 0;
+}
+.doc-icon {
+  color: #4e54a6;
+  background: #eef0fb;
+  border-radius: 9px;
+  padding: 9px;
+}
+.doc-name {
+  flex: 1;
+  min-width: 0;
+}
+.doc-name strong,
+.doc-event strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.doc-name strong,
+.doc-name small,
+.doc-event small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.doc-status {
+  font-size: 12px;
+  font-weight: 600;
+  background: #edf0fb;
+  color: #414978;
+  border-radius: 16px;
+  padding: 4px 10px;
+}
+.doc-status.Submitted,
+.doc-status.ReturnedForRevision {
+  color: #815523;
+  background: #fcf0d6;
+}
+.doc-status.Approved {
+  color: #195b43;
+  background: #e2f3e8;
+}
+.doc-form {
+  display: grid;
+  gap: 16px;
+  max-width: 680px;
+}
+.doc-form button {
+  justify-self: start;
+}
+.doc-field {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.doc-field select,
+.doc-field input,
+.doc-field textarea {
+  background: white;
+  padding: 11px;
+  border: 1px solid #b5c5bc;
+  border-radius: 7px;
+  width: 100%;
+  min-width: 0;
+}
+.doc-field input::file-selector-button {
+  color: #225849;
+  background: #eaf1eb;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 9px;
+  border-radius: 5px;
+}
+.doc-detail > * + * {
+  margin-top: 18px;
+}
+.doc-revision {
+  padding-top: 18px;
+  border-top: 1px solid #e3e8f1;
+}
+.doc-heading h2,
+.doc-event p {
+  overflow-wrap: anywhere;
+}
+.doc-event p {
+  white-space: pre-wrap;
+}
+.doc-detail [role="alert"],
+.doc-form [role="alert"] {
+  color: #923b2c;
+}
+.doc-controls {
+  flex-wrap: wrap;
+}
+.plan-actions {
+  container-type: inline-size;
+  display: flex;
+  gap: 8px;
+}
+.plan-actions button { white-space: nowrap; }
+.plan-action-short { display: none; }
+@container (max-width: 39rem) {
+  .plan-actions button {
+    flex: 1;
+    flex-direction: column;
+    gap: 3px;
+    padding: 6px 4px;
+    min-height: 44px;
+  }
+  .plan-action-label { display: none; }
+  .plan-action-short { display: inline; }
+}
+@media (max-width: 550px) {
+  .doc-record {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .doc-icon {
+    display: none;
+  }
+  .doc-name {
+    min-width: 46%;
+  }
+  .doc-heading {
+    align-items: start;
+  }
+  .doc-toolbar {
+    gap: 10px;
+  }
+}
+

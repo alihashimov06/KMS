@@ -1,0 +1,13 @@
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${KMS_SQL_PASSWORD:?Set KMS_SQL_PASSWORD}
+    ports:
+      - "127.0.0.1:14333:1433"
+    volumes:
+      - kms-sql:/var/opt/mssql
+volumes:
+  kms-sql:

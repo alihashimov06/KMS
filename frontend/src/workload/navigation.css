@@ -1,0 +1,59 @@
+.rail .wl-nav > button {
+  width: 100%;
+  display: flex;
+  text-align: left;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 13px;
+  min-height: 43px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #f4edf8;
+}
+.wl-nav > button svg {
+  flex-shrink: 0;
+}
+.wl-chevron {
+  margin-left: auto;
+  transition: transform 0.2s ease-out;
+}
+.wl-nav > button[aria-expanded="true"] .wl-chevron {
+  transform: rotate(180deg);
+}
+.wl-subnav {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.2s ease-out,
+    visibility 0.2s;
+}
+.wl-subnav[data-open="true"] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+.wl-subnav > div {
+  overflow: hidden;
+}
+.rail .wl-subnav a {
+  margin-left: 24px;
+  padding: 6px 10px 6px 16px;
+  min-height: 32px;
+  font-size: 13px;
+  border-left: 1px solid #ffffff2e;
+  border-radius: 0 6px 6px 0;
+}
+.compact .wl-nav > button {
+  justify-content: center;
+}
+.compact .wl-nav > button span,
+.compact .wl-chevron {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wl-subnav,
+  .wl-chevron {
+    transition: none;
+  }
+}
